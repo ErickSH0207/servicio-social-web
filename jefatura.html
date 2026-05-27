@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Jefatura</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header class="header">
+
+  <div class="logo">
+    <h1>Panel de Jefatura</h1>
+    <p>Indicadores y reportes institucionales</p>
+  </div>
+
+  <nav class="navbar">
+    <a href="index.html">Inicio</a>
+    <a href="admin.html">Administrativo</a>
+    <a href="#" onclick="cerrarSesion()">Cerrar sesión</a>
+    <a href="reportes.html">Reportes</a>
+  </nav>
+
+</header>
+
+<main>
+
+<section class="section">
+
+  <h2 class="section-title">
+    Indicadores generales
+  </h2>
+
+  <div class="dashboard">
+
+    <div class="metric">
+      <h3 id="metricSolicitudes">1</h3>
+      <p>Solicitudes registradas</p>
+    </div>
+
+    <div class="metric">
+      <h3 id="metricValidadas">1</h3>
+      <p>Solicitudes validadas</p>
+    </div>
+
+    <div class="metric">
+      <h3>95%</h3>
+      <p>Disponibilidad del sistema</p>
+    </div>
+
+    <div class="metric">
+      <h3>3s</h3>
+      <p>Tiempo máximo de respuesta</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="section light">
+
+  <h2 class="section-title">
+    Reportes institucionales
+  </h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Solicitudes por carrera</h3>
+
+      <p>ISC: 45</p>
+      <p>Industrial: 30</p>
+      <p>Mecatrónica: 20</p>
+      <p>Administración: 15</p>
+    </div>
+
+    <div class="card">
+      <h3>Estados del trámite</h3>
+
+      <p>✔ Validadas</p>
+      <p>⏳ Pendientes</p>
+      <p>❌ Rechazadas</p>
+    </div>
+
+    <div class="card">
+      <h3>Control de folios</h3>
+
+      <p>
+        El sistema genera folios únicos y evita duplicidades mediante
+        control digital centralizado.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="section">
+  <h2 class="section-title">Dashboard visual</h2>
+
+  <div class="charts-grid">
+    <div class="chart-card">
+      <h3>Solicitudes por estatus</h3>
+      <canvas id="graficaEstatus"></canvas>
+    </div>
+
+    <div class="chart-card">
+      <h3>Solicitudes por carrera</h3>
+      <canvas id="graficaCarreras"></canvas>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+
+  <h2 class="section-title">
+    Monitoreo del sistema
+  </h2>
+
+  <table>
+
+    <thead>
+      <tr>
+        <th>Métrica</th>
+        <th>Estado</th>
+        <th>Resultado</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>Disponibilidad</td>
+        <td>
+          <span class="badge validado">
+            Estable
+          </span>
+        </td>
+        <td>95%</td>
+      </tr>
+
+      <tr>
+        <td>Seguridad</td>
+        <td>
+          <span class="badge validado">
+            Protegido
+          </span>
+        </td>
+        <td>Activa</td>
+      </tr>
+
+      <tr>
+        <td>OCR / IA</td>
+        <td>
+          <span class="badge pendiente">
+            Simulación
+          </span>
+        </td>
+        <td>En desarrollo</td>
+      </tr>
+
+    </tbody>
+
+  </table>
+
+</section>
+
+<section class="section light">
+
+  <h2 class="section-title">
+    Tecnologías emergentes
+  </h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>OCR Inteligente</h3>
+
+      <p>
+        Validación automática de documentos institucionales
+        mediante reconocimiento óptico de caracteres.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Automatización RPA</h3>
+
+      <p>
+        Automatización del flujo de solicitudes, validaciones
+        y generación de folios.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Business Intelligence</h3>
+
+      <p>
+        Panel de indicadores en tiempo real para detectar
+        retrasos y carga administrativa.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Trazabilidad digital</h3>
+
+      <p>
+        Protección e integridad de folios mediante mecanismos
+        digitales de trazabilidad.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>Sistema de Continuidad Digital para el Servicio Social</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+<script>
+  protegerPagina("jefatura");
+</script>
+</body>
+</html>

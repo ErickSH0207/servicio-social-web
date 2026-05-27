@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reportes Institucionales</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+
+  <div class="logo">
+    <h1>Reportes Institucionales</h1>
+    <p>Generación y exportación de reportes</p>
+  </div>
+
+  <nav class="navbar">
+    <a href="jefatura.html">Jefatura</a>
+    <a href="admin.html">Administrativo</a>
+    <a href="#" onclick="cerrarSesion()">Cerrar sesión</a>
+  </nav>
+
+</header>
+
+<main>
+
+<section class="section">
+
+  <h2 class="section-title">
+    Filtros de búsqueda
+  </h2>
+
+  <form class="formulario">
+
+    <label>Periodo</label>
+    <select>
+      <option>2026 - Enero / Junio</option>
+      <option>2026 - Agosto / Diciembre</option>
+    </select>
+
+    <label>Carrera</label>
+    <select>
+      <option>Todas</option>
+      <option>Sistemas</option>
+      <option>Industrial</option>
+      <option>Mecatrónica</option>
+      <option>Administración</option>
+    </select>
+
+    <label>Estatus</label>
+    <select>
+      <option>Todos</option>
+      <option>Pendiente</option>
+      <option>Validado</option>
+      <option>Rechazado</option>
+    </select>
+
+    <button
+      type="button"
+      class="btn-primary"
+      onclick="generarReporte()"
+    >
+      Generar reporte
+    </button>
+
+  </form>
+
+</section>
+
+<section class="section light">
+
+  <h2 class="section-title">
+    Resultados del reporte
+  </h2>
+
+  <div class="table-container">
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Folio</th>
+          <th>Alumno</th>
+          <th>Carrera</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+
+      <tbody id="tablaReportes">
+
+        <tr>
+          <td id="reporteFolio">---</td>
+          <td id="reporteNombre">---</td>
+          <td id="reporteCarrera">---</td>
+
+          <td>
+            <span
+              class="badge pendiente"
+              id="reporteEstado"
+            >
+              Pendiente
+            </span>
+          </td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <div class="hero-buttons" style="margin-top: 25px;">
+
+    <button
+      class="btn-primary"
+      onclick="window.print()"
+    >
+      Exportar PDF
+    </button>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>Sistema de Continuidad Digital para el Servicio Social</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+
+<script>
+  protegerPagina("jefatura");
+</script>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel del Alumno</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">
+    <h1>Panel del Alumno</h1>
+    <p>Seguimiento de trámite de Servicio Social</p>
+  </div>
+
+  <nav class="navbar">
+    <a href="index.html">Inicio</a>
+    <a href="registro.html">Nueva solicitud</a>
+    <a href="#" onclick="cerrarSesion()">Cerrar sesión</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="section">
+    <h2 class="section-title">Estado de mi trámite</h2>
+
+    <div class="dashboard">
+      <div class="metric">
+        <h3 id="folioAlumno">---</h3>
+        <p>Folio asignado</p>
+      </div>
+
+      <div class="metric">
+        <h3 id="estadoAlumno">---</h3>
+        <p>Estado actual</p>
+      </div>
+
+      <div class="metric">
+        <h3>3s</h3>
+        <p>Tiempo máximo de respuesta</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section light">
+    <h2 class="section-title">Notificaciones</h2>
+
+    <div class="alerta" id="notificacionAlumno">
+      No hay notificaciones disponibles.
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Expediente digital</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Datos del estudiante</h3>
+        <p><strong>Nombre:</strong> <span id="nombreAlumno">---</span></p>
+        <p><strong>Número de control:</strong> <span id="controlAlumnoPanel">---</span></p>
+        <p><strong>Correo:</strong> <span id="correoAlumnoPanel">---</span></p>
+        <p><strong>Teléfono:</strong> <span id="telefonoAlumnoPanel">---</span></p>
+        <p><strong>Carrera:</strong> <span id="carreraAlumnoPanel">---</span></p>
+        <p><strong>Semestre:</strong> <span id="semestreAlumnoPanel">---</span></p>
+        <p><strong>Trámite:</strong> Servicio Social</p>
+        <p><strong>Modalidad:</strong> Digital</p>
+      </div>
+
+      <div class="card">
+  <h3>Documentos</h3>
+  <p>Seguro facultativo:</p>
+  <iframe id="previewSeguro" width="100%" height="200" style="border:1px solid #ccc;"></iframe>
+
+  <p>Carta de presentación:</p>
+  <iframe id="previewCarta" width="100%" height="200" style="border:1px solid #ccc;"></iframe>
+
+  <p>Identificación escolar:</p>
+  <iframe id="previewIdentificacion" width="100%" height="200" style="border:1px solid #ccc;"></iframe>
+</div>
+
+      <div class="card">
+        <h3>Seguridad del expediente</h3>
+        <p>
+          La información del estudiante debe protegerse mediante control de acceso,
+          confidencialidad y almacenamiento seguro.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section light">
+    <h2 class="section-title">Historial del trámite</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Fecha</th>
+          <th>Acción</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Actual</td>
+          <td>Solicitud enviada por el estudiante</td>
+          <td>
+            <span class="badge pendiente" id="historialEstado">
+              Pendiente
+            </span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Sistema de Continuidad Digital para el Servicio Social</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  protegerPagina("alumno");
+</script>
+</body>
+</html>

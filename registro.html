@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de Solicitud</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">
+    <h1>Registro de Solicitud</h1>
+    <p>Servicio Social en un Clic</p>
+  </div>
+
+  <nav class="navbar">
+    <a href="index.html">Inicio</a>
+    <a href="login.html">Iniciar sesión</a>
+  </nav>
+</header>
+
+<main>
+  <section class="section">
+    <h2 class="section-title">Formulario de Servicio Social</h2>
+
+    <form class="formulario" id="formRegistro">
+      <h3>Datos personales</h3>
+
+      <label>Nombre completo</label>
+      <input type="text" id="nombre" required placeholder="Ej. Erick Rodrigo Moreno Santibáñez">
+
+      <label>Número de control</label>
+      <input type="text" id="control" required maxlength="9" placeholder="Ej. 226800000">
+
+      <label>Correo institucional</label>
+      <input type="email" id="correo" required placeholder="correo@institucion.edu.mx">
+
+      <label>Teléfono</label>
+      <input type="tel" id="telefono" required maxlength="10" placeholder="10 dígitos">
+
+      <h3>Datos académicos</h3>
+
+      <label>Carrera</label>
+      <select id="carrera" required>
+        <option value="">Selecciona una carrera</option>
+        <option>Ingeniería en Sistemas Computacionales</option>
+        <option>Ingeniería Industrial</option>
+        <option>Ingeniería Mecatrónica</option>
+        <option>Administración</option>
+      </select>
+
+      <label>Semestre</label>
+      <select id="semestre" required>
+        <option value="">Selecciona semestre</option>
+        <option>6° semestre</option>
+        <option>7° semestre</option>
+        <option>8° semestre</option>
+        <option>9° semestre</option>
+      </select>
+
+      <h3>Documentación requerida</h3>
+
+      <label>Seguro facultativo</label>
+      <input type="file" id="seguro" required>
+
+      <label>Carta de presentación</label>
+      <input type="file" id="carta" required>
+
+      <label>Identificación escolar</label>
+      <input type="file" id="identificacion" required>
+
+      <label>Observaciones</label>
+      <textarea placeholder="Escribe alguna observación si es necesario"></textarea>
+
+      <button type="submit" class="btn-primary">Enviar solicitud</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>Sistema de Continuidad Digital para el Servicio Social</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>

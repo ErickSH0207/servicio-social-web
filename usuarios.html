@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administración de Usuarios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">
+    <h1>Administración de Usuarios</h1>
+    <p>Gestión de roles y permisos del sistema</p>
+  </div>
+
+  <nav class="navbar">
+    <a href="admin.html">Administrativo</a>
+    <a href="jefatura.html">Jefatura</a>
+    <a href="#" onclick="cerrarSesion()">Cerrar sesión</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="section">
+  <h2 class="section-title">Registrar nuevo usuario</h2>
+
+  <form class="formulario" id="formUsuario">
+    <label>Nombre completo</label>
+    <input type="text" id="usuarioNombre" required>
+
+    <label>Correo institucional</label>
+    <input type="email" id="usuarioCorreo" required>
+
+    <label>Rol</label>
+    <select id="usuarioRol" required>
+      <option value="">Selecciona un rol</option>
+      <option>Alumno</option>
+      <option>Personal Administrativo</option>
+      <option>Jefatura</option>
+      <option>Administrador del Sistema</option>
+    </select>
+
+    <label>Estado de cuenta</label>
+    <select id="usuarioEstado" required>
+      <option>Activo</option>
+      <option>Inactivo</option>
+    </select>
+
+    <button type="submit" class="btn-primary">Guardar usuario</button>
+  </form>
+</section>
+
+<section class="section light">
+  <h2 class="section-title">Usuarios registrados</h2>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Correo</th>
+          <th>Rol</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+
+      <tbody id="tablaUsuarios">
+        <tr>
+          <td>Usuario de prueba</td>
+          <td>admin@institucion.edu.mx</td>
+          <td>Personal Administrativo</td>
+          <td><span class="badge validado">Activo</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>Sistema de Continuidad Digital para el Servicio Social</p>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+  protegerPagina("admin");
+</script>
+
+</body>
+</html>
